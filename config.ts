@@ -85,9 +85,9 @@ export const BATCHES: BatchConfig[] = [
         // --- SEMESTER 1 SUBJECTS ---
         subjectConfig: {
           defaultMaxMarks: {
-            Theory: 20,
+            Theory: 16,
             Lab: 20,
-            "Lab+Theory": 20
+            "Lab+Theory": 10
           },
           departments: {
 "AI&DS": [
