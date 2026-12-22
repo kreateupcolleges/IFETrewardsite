@@ -64,7 +64,7 @@ export const BATCHES: BatchConfig[] = [
              "MECH": { id: "1ZJmjgTDyo6sq37bk3JVvgDomA0fmgnwRQ9m-yAxbMcc", name: "MECH" },
              "CSE(CS)": { id: "1N240xwepmpBzUdMj-AiW8x8zMBjmnOf2BlkS_MpqjE8", name: "CSE(CS)" },
              "CIVIL": { id: "1FyFi84YSKHGHHxBE0rEd_LhCJWeNcwXj3VXSd3QK-SI", name: "CIVIL" },
-             "AI&DS": { id: "1GoNRUd0b6RiZvbIvOfqo1hoziw10LWk8QoUKqlb6o5", name: "AI&DS" },
+             "AI&DS": { id: "1GoNRUd0b6RiZvbIvOfqo1hoziw10LWk8QoUKqlb6o54", name: "AI&DS" },
              "CSE": { id: "17fPR-k6rhjPWZQd9gfKCjCvhAHzvzVNF4hHIgdiXUg4", name: "CSE" },
              "ECE": { id: "1aGn8jBtWap1-sLjTa7kwk2QLFAxyRUgXquYvt76ADgE", name: "ECE" },
              "EEE": { id: "1vhe4PbcaTGxpyEjIKCGMjcDWxVKZfDbjzRa3Ak9qRv8", name: "EEE" },
