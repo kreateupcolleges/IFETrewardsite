@@ -15,7 +15,7 @@ export interface InternalSheetConfig {
 // Configuration for a specific subject
 export interface SubjectRule {
   code: string;
-  type: 'Theory' | 'Lab' | 'Lab + Theory';
+  type: 'Theory' | 'Lab' | 'Theory + Lab';
   maxMarks: number;
 }
 
@@ -25,7 +25,7 @@ export interface SemesterSubjectConfig {
   defaultMaxMarks: {
     Theory: number;
     Lab: number;
-    "Lab + Theory": number;
+    "Theory + Lab": number;
   };
   // Specific definitions per department
   departments: {
